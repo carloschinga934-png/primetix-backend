@@ -1,0 +1,11 @@
+meta {
+  name: Get Public Event Images
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/api/public/events/{{slug}}/images
+  body: none
+  auth: none
+}

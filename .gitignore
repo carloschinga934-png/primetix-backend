@@ -1,0 +1,59 @@
+# Dependencias
+/node_modules/
+typings/
+
+# Entornos y variables privadas
+.env
+.env.*
+!.env.example
+
+# Archivos privados y exportaciones
+Primetix_API_export.json
+extracto.txt
+extracto2.txt
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Bases de datos y almacenamiento local
+*.db
+*.sqlite
+*.sqlite3
+
+# Compilación / Build
+/dist/
+/build/
+out/
+
+# Cobertura de pruebas
+/coverage/
+.nyc_output/
+
+# OS y editores
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Opencode configs
+opencode.json

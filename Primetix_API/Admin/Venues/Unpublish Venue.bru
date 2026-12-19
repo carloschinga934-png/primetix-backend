@@ -1,0 +1,15 @@
+meta {
+  name: Unpublish Venue
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/api/v1/admin/venues/{{venueId}}/unpublish
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

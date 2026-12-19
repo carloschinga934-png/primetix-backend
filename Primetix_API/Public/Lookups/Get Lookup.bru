@@ -1,0 +1,11 @@
+meta {
+  name: Get Lookup
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/api/v1/lookups/{{lookupType}}
+  body: none
+  auth: none
+}

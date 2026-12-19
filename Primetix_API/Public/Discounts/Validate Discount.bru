@@ -1,0 +1,28 @@
+meta {
+  name: Validate Discount
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/api/public/checkout/discounts/validate
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "eventSlug": "mi-evento-2026",
+    "code": "CODIGO10",
+    "items": [
+      {
+        "sectionId": "0a03d0c8-1c4e-4f5a-8c7b-9d2e1f3a4b5c",
+        "quantity": 2
+      }
+    ]
+  }
+}

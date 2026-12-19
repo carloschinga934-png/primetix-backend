@@ -1,0 +1,33 @@
+meta {
+  name: Create Venue
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/api/v1/admin/venues
+  body: json
+  auth: bearer
+}
+
+headers {
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "name": "Nuevo Recinto",
+    "viewBox": {
+      "width": 1000,
+      "height": 600
+    },
+    "backgroundImage": null,
+    "snapToGrid": true,
+    "gridSize": 2,
+    "currencyCode": "GTQ"
+  }
+}

@@ -1,0 +1,15 @@
+meta {
+  name: List Discounts
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/api/v1/admin/discounts?eventId={{eventId}}&type=percentage&onlyActive=true
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

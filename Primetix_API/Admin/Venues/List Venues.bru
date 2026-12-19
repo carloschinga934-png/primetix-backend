@@ -1,0 +1,15 @@
+meta {
+  name: List Venues
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/api/v1/admin/venues?page=1&limit=20&sort=-createdAt&filter[published]=true&filter[q]=&filter[city]=&filter[countryCode]=
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

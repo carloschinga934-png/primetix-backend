@@ -1,0 +1,37 @@
+meta {
+  name: Update Discount
+  type: http
+  seq: 5
+}
+
+put {
+  url: {{baseUrl}}/api/v1/admin/discounts/{{discountId}}
+  body: json
+  auth: bearer
+}
+
+headers {
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "eventId": "0a03d0c8-1c4e-4f5a-8c7b-9d2e1f3a4b5c",
+    "concept": "Descuento actualizado",
+    "discountType": "percentage",
+    "percentageRate": 15,
+    "fixedAmount": null,
+    "buyQty": null,
+    "freeQty": null,
+    "sectionId": null,
+    "maxAppPerSale": null,
+    "startDate": "2026-09-01T00:00:00.000Z",
+    "endDate": "2026-10-31T23:59:59.000Z",
+    "salesDescription": "15% de descuento",
+    "codesTokens": []
+  }
+}

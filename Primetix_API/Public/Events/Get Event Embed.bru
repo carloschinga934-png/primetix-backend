@@ -1,0 +1,11 @@
+meta {
+  name: Get Event Embed
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/api/public/embed/{{eventSlug}}?nocache=false
+  body: none
+  auth: none
+}

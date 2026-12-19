@@ -1,0 +1,15 @@
+meta {
+  name: Get Event Tiers
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/api/v1/admin/events/{{eventId}}/tiers
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

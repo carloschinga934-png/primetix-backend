@@ -1,0 +1,11 @@
+meta {
+  name: Get Public Event Discounts
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/api/public/events/{{slug}}/discounts?type=percentage&section=
+  body: none
+  auth: none
+}

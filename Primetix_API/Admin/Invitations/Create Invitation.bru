@@ -1,0 +1,28 @@
+meta {
+  name: Create Invitation
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/api/v1/admin/invitations
+  body: json
+  auth: bearer
+}
+
+headers {
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "eventId": "0a03d0c8-1c4e-4f5a-8c7b-9d2e1f3a4b5c",
+    "identification": "123456789",
+    "completeName": "Nombre Completo",
+    "heAttended": false
+  }
+}

@@ -1,0 +1,52 @@
+meta {
+  name: Create Event
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/api/v1/admin/events
+  body: json
+  auth: bearer
+}
+
+headers {
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "venueId": "0a03d0c8-1c4e-4f5a-8c7b-9d2e1f3a4b5c",
+    "slug": "mi-evento-2026",
+    "name": "Mi Evento 2026",
+    "description": "Descripción del evento",
+    "startsAt": "2026-09-01T20:00:00.000Z",
+    "endsAt": "2026-09-02T01:00:00.000Z",
+    "doorsOpenAt": "2026-09-01T19:00:00.000Z",
+    "saleStartsAt": null,
+    "saleEndsAt": null,
+    "eventStatusId": 1,
+    "currencyId": 1,
+    "sectionsJson": null,
+    "decorationsJson": null,
+    "totalCapacity": 500,
+    "totalSeats": 500,
+    "capacityOverride": null,
+    "venueNameSnapshot": "Nombre del Recinto",
+    "promoterId": null,
+    "categoryId": 1,
+    "city": "Ciudad",
+    "addressLine": "Dirección",
+    "coverImageUrl": null,
+    "inCatalog": false,
+    "tagline": null,
+    "tagsJson": null,
+    "minPriceCents": 10000,
+    "maxPriceCents": 50000,
+    "viewersCount": 0
+  }
+}

@@ -1,0 +1,11 @@
+meta {
+  name: Get Public Event Tiers
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/api/public/events/{{slug}}/tiers
+  body: none
+  auth: none
+}

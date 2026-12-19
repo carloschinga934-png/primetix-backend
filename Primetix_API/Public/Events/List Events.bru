@@ -1,0 +1,11 @@
+meta {
+  name: List Events
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/api/public/events?hero=true&catalog=false&page=1&limit=20&category=&promoter=&city=&fromDate=&toDate=&q=&sort=startsAt:asc
+  body: none
+  auth: none
+}

@@ -1,0 +1,38 @@
+meta {
+  name: Update Venue
+  type: http
+  seq: 2
+}
+
+put {
+  url: {{baseUrl}}/api/v1/admin/venues/{{venueId}}
+  body: json
+  auth: bearer
+}
+
+headers {
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "name": "Recinto Actualizado",
+    "description": "Descripción del recinto",
+    "city": "Ciudad",
+    "addressLine": "Dirección",
+    "countryCode": "GT",
+    "viewBox": {
+      "width": 1200,
+      "height": 700
+    },
+    "snapToGrid": true,
+    "gridSize": 2,
+    "localities": [],
+    "decorations": [],
+    "version": 1
+  }
+}
